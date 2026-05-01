@@ -1,0 +1,24 @@
+basically just random data here, it does not matter is's just demo data
+{
+  "name": "",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap-icons": "^1.5.0",
+    "connect-flash": "^0.1.1",
+    "connect-mongo": "^4.4.1",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "express-session": "^1.17.2",
+    "hbs": "^4.1.2",
+    "hbs-utils": "^0.0.4",
+    "mongoose": "^5.13.2",
+    "passport": "^0.4.1",
+    "passport-github2": "^0.1.12"
+  }
+}
